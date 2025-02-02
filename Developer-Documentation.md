@@ -1,3 +1,4 @@
+# Database Schema
 The database stores information about gym members, payments, attendance, and reports.
 
 ### **1️⃣ `members` Table**
